@@ -1,1 +1,8 @@
 
+Apache’s role: Apache is a local web server. When a project is opened through localhost, Apache receives the browser request and serves files such as index.html, CSS, JavaScript, and images from the configured project/document root. The browser then downloads and executes the JavaScript. Apache does not perform the quiz/grading calculations itself.
+
+checkResult(50): It should return "Pass" because the grading rules specify:
+
+0–49 → Try again
+50–74 → Pass
+Testing 49 and 50 checks the boundary between those ranges. It confirms that 49 is still classified as Try again and 50 is correctly classified as Pass, helping detect incorrect <, <=, or range conditions.
